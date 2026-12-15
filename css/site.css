@@ -446,6 +446,25 @@ section h2 {
   margin: 0;
 }
 
+
+/* Suzuri */
+
+.suzuri {
+  padding-top: clamp(48px, 7vw, 88px);
+  padding-bottom: clamp(8px, 2vw, 24px);
+}
+
+.section-lead {
+  max-width: 44rem;
+  font-size: clamp(1.0625rem, 1.8vw, 1.1875rem);
+  line-height: 1.55;
+  margin-bottom: 1.75rem;
+}
+
+.cards--flat {
+  margin-top: 0;
+}
+
 /* Responsive */
 
 @media (max-width: 960px) {
@@ -474,6 +493,10 @@ section h2 {
   .cards {
     margin-top: -80px;
     gap: 16px;
+  }
+
+  .cards--flat {
+    margin-top: 0;
   }
 
   .card {
