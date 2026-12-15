@@ -1,6 +1,6 @@
 # Human-in-the-Loop AI Research: ICIS 2026 PDW
 
-This repository holds the one-page website for our ICIS 2026 Professional Development Workshop, "Human-in-the-Loop AI Research: A Hands-on Workshop on Integrating AI into the Research Workflow" (Monday, Dec. 14, 2026, 2:00–3:30 p.m., Auditorium VII, Lisbon).
+This repository holds the one-page website for our ICIS 2026 Professional Development Workshop, "Human-in-the-Loop AI Research: A Hands-on Workshop on Integrating AI into the Research Workflow" (Monday, Dec. 14, 2026, Auditorium VII, Lisbon).
 
 Presenters:
 
